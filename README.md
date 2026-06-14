@@ -188,5 +188,3 @@ Generates:
 
 **Pranavi Baad**
 Github:https://github.com/PranaviBaad04/FoodGenAI
-
-This project is developed for educational and academic purposes.
